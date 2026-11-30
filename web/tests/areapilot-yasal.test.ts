@@ -31,6 +31,12 @@ for (const [kaynak, dosya, baslik] of adresler) {
   });
 }
 
+test("lisans sözleşmesi Microsoft Store kopyasını da kapsar", () => {
+  for (const dosya of ["EULA-tr.html", "EULA-en.html"]) {
+    assert.ok(fs.readFileSync(path.join(yasalKlasor, dosya), "utf8").includes("Microsoft Store"), dosya);
+  }
+});
+
 test("gizlilik metni Microsoft Store kopyasını da kapsar", () => {
   for (const dosya of ["PRIVACY-tr.html", "PRIVACY-en.html"]) {
     assert.ok(fs.readFileSync(path.join(yasalKlasor, dosya), "utf8").includes("Microsoft Store"), dosya);
