@@ -177,12 +177,17 @@ export default function AreaPilotLanding({ lang }: { lang: Lang }) {
               <div key={w.h}>
                 <p className="font-semibold text-white">{w.h}</p>
                 <p className="mt-1 text-sm text-muted leading-relaxed">{w.p}</p>
+                {w.link && (
+                  <a href={w.link.href} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-primary underline hover:text-primary-light">
+                    {w.link.label}
+                  </a>
+                )}
               </div>
             ))}
           </div>
           <div className="rounded-2xl border border-line bg-card p-6 space-y-3">
             <h3 className="text-lg font-bold text-white">{c.shaTitle}</h3>
-            <p className="text-sm text-muted">{c.shaNote}</p>
+            <p className="text-sm text-muted break-words">{c.shaNote}</p>
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead className="text-muted">

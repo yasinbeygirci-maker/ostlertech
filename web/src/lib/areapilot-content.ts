@@ -40,7 +40,7 @@ export interface AreaPilotCopy {
   betaItems: { h: string; p: string }[];
   warnTitle: string;
   warnIntro: string;
-  warns: { h: string; p: string }[];
+  warns: { h: string; p: string; link?: { href: string; label: string } }[];
   disclaimer: string;
   shaTitle: string;
   shaNote: string;
@@ -134,20 +134,28 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       { h: "Çizimin kopyasında dene.", p: "\"Kopyaları sil (OVERKILL)\" ve \"Kullanılmayanları temizle (PURGE)\" çizimi değiştirir. İkisi de _U ile geri alınır, ama yine de kopya üzerinde çalış." },
       { h: "Bir hata olursa", p: "AutoCAD çalışmaya devam eder, hata raporu bilgisayarına kaydedilir. Raporu sen göndermedikçe bize hiçbir şey gelmez." },
     ],
-    warnTitle: "Kurulumda göreceğin iki uyarı",
-    warnIntro: "Kurulum dosyası henüz dijital olarak imzalı değil. Bu yüzden Windows ve AutoCAD birer kez sorar. İkisi de beklenen uyarılardır.",
+    warnTitle: "Kurulumda görebileceğin uyarılar",
+    warnIntro: "Kurulum dosyası henüz dijital olarak imzalı değil. Bu yüzden Windows ve AutoCAD birer uyarı gösterebilir. Windows 11'de Akıllı Uygulama Denetimi açıksa Windows sormadan engeller; aşağıda anlatılıyor.",
     warns: [
       {
-        h: "1. Windows: \"Bilgisayarınız korundu\"",
-        p: "Windows bu dosyanın yayıncısını tanımadığı için kurulumu durdurur. Ek bilgi → Yine de çalıştır'a bas. Dosyayı yalnızca bu sayfada verdiğimiz bağlantıdan indir; başka bir yerden gelen kopyayı çalıştırma.",
+        h: "1. Windows: \"Windows kişisel bilgisayarınızı korudu\"",
+        p: "Windows bu dosyanın yayıncısını tanımadığı için kurulumu durdurur. Bu, dosyada zararlı bir şey bulunduğu anlamına gelmez. \"Ek bilgi\" bağlantısına, sonra \"Yine de çalıştır\" düğmesine bas; yanındaki \"Çalıştırma\" düğmesiyle karıştırma. Dosyayı yalnızca bu sayfada verdiğimiz bağlantıdan indir; başka bir yerden gelen kopyayı çalıştırma.",
       },
       {
         h: "2. AutoCAD: \"İmzasız çalıştırılabilir dosya\"",
         p: "AREAPILOT komutunu ilk yazdığında AutoCAD bu pencereyi açar (İngilizce AutoCAD'de: Security – Unsigned Executable File). Her zaman yükle (Always Load) seç. AutoCAD bir daha sormaz.",
       },
+      {
+        h: "\"Yine de çalıştır\" çıkmıyorsa: Akıllı Uygulama Denetimi",
+        p: "Windows 11'deki Akıllı Uygulama Denetimi (Smart App Control) açıksa, Windows güvenemediği imzasız dosyaları engeller ve tek bir uygulama için izin verme seçeneği yoktur. Bu durumda AreaPilot'un kurulumu ya da kurulan eklenti o bilgisayarda çalışmayabilir. Durumu Windows Güvenliği → Uygulama ve tarayıcı denetimi → Akıllı Uygulama Denetimi ayarları yolundan görebilirsin. Bu korumayı kapatmanı önermiyoruz; karar senin. Kapatırsan bilgisayarındaki tüm uygulamalar için kapanır. Microsoft'a göre güncel Windows'ta ayar, Windows yeniden kurulmadan tekrar açılabiliyor; ancak isteğe bağlı tanılama verisi kapalıysa ya da bilgisayar S modundaysa sıfırlama gerekebilir. Ayarı değiştirmeden önce Microsoft'un \"Akıllı Uygulama Denetimi Hakkında Sık Sorulan Sorular\" sayfasını oku. İş bilgisayarındaysan önce bilgi işlem yöneticine danış. Sorun yaşarsan destek@ostlertech.com adresine yaz.",
+        link: {
+          href: "https://support.microsoft.com/tr-tr/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions",
+          label: "Microsoft: Akıllı Uygulama Denetimi Hakkında Sık Sorulan Sorular",
+        },
+      },
     ],
     shaTitle: "İndirdiğin dosyayı doğrula",
-    shaNote: "İndirdiğin kurulum dosyasının karması aşağıdakiyle aynı olmalı. PowerShell'de: Get-FileHash \"AreaPilot-Kurulum.exe\" -Algorithm SHA256",
+    shaNote: "İndirdiğin kurulum dosyasının karması aşağıdakiyle aynı olmalı. PowerShell'de: Get-FileHash \"$env:USERPROFILE\\Downloads\\AreaPilot-Kurulum.exe\" -Algorithm SHA256 (dosya başka klasördeyse ya da adı farklıysa komutu ona göre değiştir). Aynı karma GitHub sürüm notunda da yazılıdır. Karmalar eşleşmiyorsa dosyayı çalıştırma; sil, yeniden indir. Eşleşme, dosyanın bizim yayınladığımız dosyayla aynı olduğunu gösterir; hatasız ya da zararsız olduğunu kanıtlamaz.",
     shaHead: ["Sürüm", "Yayın tarihi", "SHA-256"],
     disclaimer:
       "AreaPilot \"olduğu gibi\" sunulur. Hesaplanan alan ve miktarları kullanmadan önce kendi çiziminizle kontrol edin; hatalar olabilir. Kanunen sınırlandırılamayan sorumluluklar saklıdır.",
@@ -160,7 +168,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
         "Bu form e-posta adresi ya da başka bir kişisel veri istemez ve hiçbir kayıt oluşturmaz. Her web isteği gibi IP adresin barındırma sağlayıcımız Vercel'in (ABD) kısa süreli sunucu kayıtlarında görünür. Ayrıntılar:",
       noticeLink: "AreaPilot aydınlatma metni",
       successTitle: "İndirme bağlantın hazır.",
-      successNote: "Kurulum dosyası ve rehberler GitHub üzerindeki sürüm sayfamızdan iner. Kurulumda iki uyarı göreceksin; ne yapacağın aşağıda yazıyor.",
+      successNote: "Kurulum dosyası ve rehberler GitHub üzerindeki sürüm sayfamızdan iner. Kurulumda uyarılar görebilirsin; ne yapacağın aşağıda yazıyor.",
       installer: `AreaPilot ${A.version} kurulum dosyası (Windows)`,
       guideTr: "Kullanım ve test rehberi (Türkçe, PDF)",
       guideEn: "User and test guide (English, PDF)",
@@ -184,6 +192,14 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       {
         q: "Nasıl kaldırırım?",
         a: "Windows Ayarlar → Uygulamalar → Yüklü uygulamalar → AreaPilot → Kaldır. Eklenti dosyaları ve ayarları silinir. Deneme süresi kaydı bilgisayarda kalır (yeniden kurunca süre baştan başlamaz).",
+      },
+      {
+        q: "Kurulum dosyası neden imzalı değil?",
+        a: "Windows'un tanıdığı bir yayımcı sertifikası ücretli, kimlik doğrulaması ister ve yenilenmesi gerekir. Sertifika olsa bile Windows yeni bir yazılıma hemen güvenmeyebilir. Küçük bir firmayız ve bu maliyete girmedik.",
+      },
+      {
+        q: "\"Yine de çalıştır\" düğmesi görünmüyor, ne yapmalıyım?",
+        a: "Windows 11'de Akıllı Uygulama Denetimi açık olabilir ya da bilgisayarın bir yönetici tarafından kısıtlanmış olabilir. Kurulum bölümündeki açıklamaya bak ya da destek@ostlertech.com adresine yaz.",
       },
     ],
     feedbackTitle: "Geri bildirim",
@@ -287,20 +303,28 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       { h: "Work on a copy of your drawing.", p: "\"Delete duplicates (OVERKILL)\" and \"Purge unused (PURGE)\" change the drawing. Both can be undone with _U, but use a copy anyway." },
       { h: "If something goes wrong,", p: "AutoCAD keeps running and an error report is saved on your computer. Nothing reaches us unless you send it." },
     ],
-    warnTitle: "Two warnings you will see during setup",
-    warnIntro: "The installer is not digitally signed yet, so Windows and AutoCAD each ask once. Both warnings are expected.",
+    warnTitle: "Warnings you may see during setup",
+    warnIntro: "The installer is not digitally signed yet, so Windows and AutoCAD may each show a warning. If Smart App Control is on in Windows 11, Windows blocks it without asking; see below.",
     warns: [
       {
         h: "1. Windows: \"Windows protected your PC\"",
-        p: "Windows stops the installer because it does not recognize the publisher. Click More info → Run anyway. Only download the file from the link we give you on this page; do not run a copy from anywhere else.",
+        p: "Windows stops the installer because it does not recognize the publisher. This does not mean anything harmful was found in the file. Click More info → Run anyway. Only download the file from the link we give you on this page; do not run a copy from anywhere else.",
       },
       {
         h: "2. AutoCAD: \"Security – Unsigned Executable File\"",
         p: "The first time you type AREAPILOT, AutoCAD shows this window. Choose Always Load. AutoCAD will not ask again.",
       },
+      {
+        h: "No \"Run anyway\" button? Smart App Control",
+        p: "If Smart App Control is on in Windows 11, Windows blocks unsigned files it cannot trust, and there is no way to allow a single app. In that case the AreaPilot installer, or the installed add-in, may not run on that computer. You can check it under Windows Security → App & browser control → Smart App Control settings. We do not recommend turning this protection off; the decision is yours. Turning it off removes it for every app on your computer. According to Microsoft, an up-to-date Windows lets you turn it back on without reinstalling Windows; however, if optional diagnostic data is off or the PC is in S mode, a reset may be required. Read Microsoft's \"Smart App Control Frequently Asked Questions\" page before changing it. On a work computer, ask your IT administrator first. If you run into a problem, write to destek@ostlertech.com.",
+        link: {
+          href: "https://support.microsoft.com/en-us/windows/smart-app-control-frequently-asked-questions-285ea03d-fa88-4d56-882e-6698afdb7003",
+          label: "Microsoft: Smart App Control Frequently Asked Questions",
+        },
+      },
     ],
     shaTitle: "Verify your download",
-    shaNote: "The hash of the installer you downloaded must match the one below. In PowerShell: Get-FileHash \"AreaPilot-Kurulum.exe\" -Algorithm SHA256",
+    shaNote: "The hash of the installer you downloaded must match the one below. In PowerShell: Get-FileHash \"$env:USERPROFILE\\Downloads\\AreaPilot-Kurulum.exe\" -Algorithm SHA256 (change the command if the file is in another folder or has another name). The same hash is listed in the GitHub release notes. If the hashes do not match, do not run the file; delete it and download it again. A match shows the file is the one we published; it does not prove it is free of errors or harmless.",
     shaHead: ["Version", "Release date", "SHA-256"],
     disclaimer:
       "AreaPilot is provided \"as is\". Check the calculated areas and quantities against your own drawing before you use them; errors may occur. Liability that cannot be limited by law is unaffected.",
@@ -313,7 +337,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
         "This form does not ask for an email address or any other personal data and creates no record. Like every web request, your IP address appears in the short-lived server logs of our hosting provider Vercel (USA). Details:",
       noticeLink: "AreaPilot privacy notice",
       successTitle: "Your download link is ready.",
-      successNote: "The installer and guides download from our release page on GitHub. You will see two warnings during setup; what to do is explained below.",
+      successNote: "The installer and guides download from our release page on GitHub. You may see warnings during setup; what to do is explained below.",
       installer: `AreaPilot ${A.version} installer (Windows)`,
       guideTr: "Kullanım ve test rehberi (Turkish, PDF)",
       guideEn: "User and test guide (English, PDF)",
@@ -334,6 +358,14 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       {
         q: "How do I uninstall it?",
         a: "Windows Settings → Apps → Installed apps → AreaPilot → Uninstall. The add-in files and settings are removed. The trial record stays on the computer (reinstalling does not restart the trial).",
+      },
+      {
+        q: "Why is the installer not signed?",
+        a: "A publisher certificate that Windows recognizes costs money, requires identity verification and has to be renewed. Even with one, Windows may not trust new software straight away. We are a small company and have not taken on this cost.",
+      },
+      {
+        q: "I do not see the \"Run anyway\" button. What should I do?",
+        a: "Smart App Control may be on in Windows 11, or your computer may be restricted by an administrator. See the explanation in the setup section or write to destek@ostlertech.com.",
       },
     ],
     feedbackTitle: "Feedback",
