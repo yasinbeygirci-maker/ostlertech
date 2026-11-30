@@ -31,6 +31,12 @@ for (const [kaynak, dosya, baslik] of adresler) {
   });
 }
 
+test("gizlilik metni Microsoft Store kopyasını da kapsar", () => {
+  for (const dosya of ["PRIVACY-tr.html", "PRIVACY-en.html"]) {
+    assert.ok(fs.readFileSync(path.join(yasalKlasor, dosya), "utf8").includes("Microsoft Store"), dosya);
+  }
+});
+
 test("satın alma kutusundaki sözleşme ve gizlilik bağlantıları bu adreslere gider", () => {
   const sales = fs.readFileSync(path.join(kok, "src", "lib", "areapilot-sales.ts"), "utf8");
   for (const [kaynak] of adresler) assert.ok(sales.includes(`href: "${kaynak}"`), kaynak);
