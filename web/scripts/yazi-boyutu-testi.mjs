@@ -18,7 +18,7 @@ const GOVDE = parseFloat(arg("govde", "15"));
 const WIDTHS = arg("genislik", "1440,1024,768,390").split(",").map(Number);
 const ROTALAR_VARSAYILAN = [
   "/", "/areapilot", "/cornertab", "/cornertab/privacy", "/diasync/delete-account", "/diasync/privacy", "/dijital-guvenlik-plani", "/telefon-calinirsa",
-  "/en", "/en/areapilot", "/en/cornertab", "/en/cornertab/privacy", "/en/digital-security-plan", "/en/if-your-phone-is-stolen", "/en/offline-password-manager",
+  "/en", "/en/areapilot", "/en/areapilot/help", "/en/cornertab", "/en/cornertab/privacy", "/en/digital-security-plan", "/en/if-your-phone-is-stolen", "/en/offline-password-manager",
   "/en/oklar/privacy", "/en/otopark/privacy", "/en/password-manager-comparison", "/en/password-manager-with-authenticator",
   "/en/pricing", "/en/privacy", "/en/refunds", "/en/security-checklist", "/en/syncsite", "/en/syncsite/delete-account",
   "/en/syncsite/privacy", "/en/terms", "/gizlilik", "/guvenli-sifre-olusturucu", "/guvenlik-kontrol-listesi", "/hakkimizda",

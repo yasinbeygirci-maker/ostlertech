@@ -5,17 +5,19 @@ import { EnHeader, EnFooter } from "./EnShell";
 import { COMPANY, LEGAL_UPDATED, LEGAL_UPDATED_EN } from "@/lib/site";
 
 // Yasal ve kurumsal sayfaların ortak düzeni.
-export default function LegalPage({ eyebrow, title, children, updated = true, updatedOn, lang = "tr", altLink }: {
+export default function LegalPage({ eyebrow, title, children, updated = true, updatedOn, lang = "tr", altLink, enCta }: {
   // eyebrow: marka adı büyük harfte Türkçe kuralıyla bozulmasın diye (Hozeni → HOZENİ) <span lang="en"> verilebilir.
   eyebrow: ReactNode; title: string; children: ReactNode; updated?: boolean;
   // Yalnız bu sayfa değiştiyse kendi tarihi; verilmezse ortak LEGAL_UPDATED(_EN) gösterilir.
   updatedOn?: string;
   // İngilizce sürümler (/en/...) için lang="en"; altLink diğer dildeki sayfaya bağlantı.
   lang?: "tr" | "en"; altLink?: { href: string; label: string };
+  // İngilizce üst çubuğun sağ düğmesi; verilmezse EnHeader varsayılanı (SyncPass).
+  enCta?: { href: string; label: string; menuLabel: string };
 }) {
   return (
     <main className="min-h-screen bg-background text-foreground">
-      {lang === "en" ? <EnHeader trHref={altLink?.href ?? "/"} /> : <Navbar />}
+      {lang === "en" ? <EnHeader trHref={altLink?.href ?? "/"} cta={enCta} /> : <Navbar />}
       <article lang={lang} className="max-w-3xl mx-auto px-5 pt-36 pb-24">
         <p className="eyebrow">{eyebrow}</p>
         <h1 className="mt-3 text-4xl md:text-5xl font-extrabold tracking-tight text-white">{title}</h1>

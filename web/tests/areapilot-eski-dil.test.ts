@@ -10,7 +10,7 @@ const kok = path.join(process.cwd(), "src");
 const dosyalar = [
   "lib/areapilot-content.ts", "lib/areapilot.ts", "lib/areapilot-sales.ts", "lib/areapilot-legal.ts",
   "lib/videos.ts", "lib/urunler.ts", "lib/license-mail-copy.ts",
-  "app/(tr)/areapilot/page.tsx", "app/(en)/en/areapilot/page.tsx", "app/(en)/en/videos/page.tsx",
+  "app/(tr)/areapilot/page.tsx", "app/(en)/en/areapilot/page.tsx", "app/(en)/en/areapilot/help/page.tsx", "app/(en)/en/videos/page.tsx",
   "components/AreaPilotLanding.tsx",
 ];
 
