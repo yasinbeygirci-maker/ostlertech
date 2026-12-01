@@ -56,11 +56,14 @@ test("Kullanım Koşulları md. 8: sözleşme adresi ve Marketplace ilk çalış
   assert.ok(!legal.includes("kurulum sırasında ve “AreaPilot Hakkında”"));
 });
 
-test("AreaPilot sayfasında yalnız denenen AutoCAD sürümleri (2022 ve 2027) yazar, 2021 yok", () => {
+test("AreaPilot sayfası: 2022 kullanımı sürüm numarasıyla, güncel indirme 2022'de doğrulanmadı", () => {
   const icerik = fs.readFileSync(path.join(kok, "src", "lib", "areapilot-content.ts"), "utf8");
   assert.ok(!/AutoCAD 2021|2021 dışındaki|other than 2021/.test(icerik));
-  assert.ok(icerik.includes("AutoCAD 2022 ve 2027"));
-  assert.ok(icerik.includes("AutoCAD 2022 and 2027"));
+  assert.ok(!/AutoCAD 2022 ve 2027|AutoCAD 2022 and 2027/.test(icerik));
+  assert.ok(icerik.includes("1.0.0 sürümü her gün"));
+  assert.ok(icerik.includes("AreaPilot 1.0.0 is used every day"));
+  assert.ok(icerik.includes("2022'de çalıştığı henüz doğrulanmadı"));
+  assert.ok(icerik.includes("not yet been confirmed to work in 2022"));
 });
 
 // Yayın kapısı: sürüm tarihi yer tutucusu dolmadan siteye yayınlanmaz. Yayın günü YAYIN_KAPISI=1 npm test ile koşulur.

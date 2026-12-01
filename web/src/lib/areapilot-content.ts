@@ -125,7 +125,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
     ],
     betaTitle: "Denemeden önce, açıkça",
     betaIntro:
-      "AreaPilot her gün gerçek cephe çizimlerinde AutoCAD 2022'de kullanılıyor; AutoCAD 2027'de de denendi. Eklenti AutoCAD 2013-2027 için derlendi; 2022 ve 2027 dışındaki sürümlerde henüz denenmedi. Başka bir sürüm kullanıyorsan önce 7 günlük tam denemeyle kendi sürümünde dene; çalışıp çalışmadığını bize yazman da büyük yardım olur.",
+      "AreaPilot'un 1.0.0 sürümü her gün gerçek cephe çizimlerinde AutoCAD 2022'de kullanılıyor. AutoCAD 2027'de de denendi. İndirilen güncel sürümün 2022'de çalıştığı henüz doğrulanmadı; önce 7 günlük tam denemeyle kendi bilgisayarında dene. Eklenti AutoCAD 2013-2027 için derlendi; diğer sürümlerde henüz denenmedi. Çalışıp çalışmadığını bize yazman da büyük yardım olur.",
     betaItems: [
       {
         h: "Deneme süresi:",
@@ -186,7 +186,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       },
       {
         q: "Hangi AutoCAD sürümlerinde çalışır?",
-        a: "AutoCAD 2013-2027 (64 bit) için hazırlandı. Denendiği sürümler AutoCAD 2022 ve 2027; diğer sürümlerde henüz denenmedi. Satın almadan önce 7 günlük tam denemeyle kendi sürümünde dene; nasıl çalıştığını yazarsan listeyi buna göre güncelleriz.",
+        a: "AutoCAD 2013-2027 (64 bit) için hazırlandı. AutoCAD 2022'de 1.0.0 sürümü kullanılıyor, AutoCAD 2027'de de denendi. İndirilen güncel sürümün 2022'de çalıştığı henüz doğrulanmadı; diğer sürümlerde henüz denenmedi. Satın almadan önce 7 günlük tam denemeyle kendi sürümünde dene; nasıl çalıştığını yazarsan listeyi buna göre güncelleriz.",
       },
       { q: "AutoCAD LT'de çalışır mı?", a: "Hayır. AreaPilot, AutoCAD'in .NET eklenti altyapısını kullanır; AutoCAD LT bu tür eklentileri yüklemez." },
       {
@@ -294,7 +294,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
     ],
     betaTitle: "Before you try it, plainly",
     betaIntro:
-      "AreaPilot is used every day on real facade drawings in AutoCAD 2022, and it has also been tested in AutoCAD 2027. The add-in is built for AutoCAD 2013-2027; versions other than 2022 and 2027 have not been tested yet. If you use another version, try it first with the 7-day full trial; telling us whether it works is also very useful.",
+      "AreaPilot 1.0.0 is used every day on real facade drawings in AutoCAD 2022. AreaPilot has also been tested in AutoCAD 2027. The current download has not yet been confirmed to work in 2022, so try it on your own computer first with the 7-day full trial. The add-in is built for AutoCAD 2013-2027; other versions have not been tested yet. Telling us whether it works is also very useful.",
     betaItems: [
       {
         h: "Trial:",
@@ -352,7 +352,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       },
       {
         q: "Which AutoCAD versions does it work with?",
-        a: "It is built for AutoCAD 2013-2027 (64-bit). The versions it has been tested in are AutoCAD 2022 and 2027; the others have not been tested yet. Try it on yours with the 7-day full trial before you buy; tell us how it runs and we will update the list.",
+        a: "It is built for AutoCAD 2013-2027 (64-bit). Version 1.0.0 is in use in AutoCAD 2022, and AreaPilot has also been tested in AutoCAD 2027. The current download has not yet been confirmed to work in 2022; other versions have not been tested yet. Try it on yours with the 7-day full trial before you buy; tell us how it runs and we will update the list.",
       },
       { q: "Does it work in AutoCAD LT?", a: "No. AreaPilot uses AutoCAD's .NET add-in platform, and AutoCAD LT does not load this kind of add-in." },
       {
