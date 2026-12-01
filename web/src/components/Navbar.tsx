@@ -26,6 +26,7 @@ const EN_PATH: Record<string, string> = {
   "/hozeni/privacy": "/en/hozeni/privacy",
   "/iki-adimli-dogrulama": "/en/password-manager-with-authenticator",
   "/kullanim-sartlari": "/en/terms",
+  "/nurayet/privacy": "/en/nurayet/privacy",
   "/oklar/privacy": "/en/oklar/privacy",
   "/otopark/privacy": "/en/otopark/privacy",
   "/packle/privacy": "/en/packle/privacy",

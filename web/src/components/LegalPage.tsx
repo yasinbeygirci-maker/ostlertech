@@ -5,7 +5,7 @@ import { EnHeader, EnFooter } from "./EnShell";
 import { COMPANY, LEGAL_UPDATED, LEGAL_UPDATED_EN } from "@/lib/site";
 
 // Yasal ve kurumsal sayfaların ortak düzeni.
-export default function LegalPage({ eyebrow, title, children, updated = true, updatedOn, lang = "tr", altLink, enCta }: {
+export default function LegalPage({ eyebrow, title, children, updated = true, updatedOn, lang = "tr", altLink, enCta, buyuk = false }: {
   // eyebrow: marka adı büyük harfte Türkçe kuralıyla bozulmasın diye (Hozeni → HOZENİ) <span lang="en"> verilebilir.
   eyebrow: ReactNode; title: string; children: ReactNode; updated?: boolean;
   // Yalnız bu sayfa değiştiyse kendi tarihi; verilmezse ortak LEGAL_UPDATED(_EN) gösterilir.
@@ -14,6 +14,8 @@ export default function LegalPage({ eyebrow, title, children, updated = true, up
   lang?: "tr" | "en"; altLink?: { href: string; label: string };
   // İngilizce üst çubuğun sağ düğmesi; verilmezse EnHeader varsayılanı (SyncPass).
   enCta?: { href: string; label: string; menuLabel: string };
+  // Gövde 17px, tarih ve dil bağlantısı 16px (verilmezse eski 14px).
+  buyuk?: boolean;
 }) {
   return (
     <main className="min-h-screen bg-background text-foreground">
@@ -22,16 +24,16 @@ export default function LegalPage({ eyebrow, title, children, updated = true, up
         <p className="eyebrow">{eyebrow}</p>
         <h1 className="mt-3 text-4xl md:text-5xl font-extrabold tracking-tight text-white">{title}</h1>
         {updated && (
-          <p className="mt-3 text-sm text-muted">
+          <p className={`mt-3 ${buyuk ? "text-base" : "text-sm"} text-muted`}>
             {lang === "en" ? `Last updated: ${updatedOn ?? LEGAL_UPDATED_EN}` : `Son güncelleme: ${updatedOn ?? LEGAL_UPDATED}`}
           </p>
         )}
         {altLink && (
-          <p className="mt-2 text-sm">
+          <p className={`mt-2 ${buyuk ? "text-base" : "text-sm"}`}>
             <a href={altLink.href} hrefLang={lang === "en" ? "tr" : "en"} className="text-primary hover:text-primary-light">{altLink.label}</a>
           </p>
         )}
-        <div className="legal mt-10 space-y-6 text-sm leading-relaxed text-muted">{children}</div>
+        <div className={`legal mt-10 space-y-6 ${buyuk ? "text-[17px]" : "text-sm"} leading-relaxed text-muted`}>{children}</div>
       </article>
       {lang === "en" ? <EnFooter /> : <Footer />}
     </main>
