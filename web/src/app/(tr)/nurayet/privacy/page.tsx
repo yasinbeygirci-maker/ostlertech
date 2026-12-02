@@ -31,7 +31,7 @@ export default function NurAyetPrivacyPage() {
 
       <H2>Cihazınızda kalan veriler</H2>
       <p>
-        Kaldığınız yer, yer imleriniz, hatim kaydınız, dualarınız, zikir sayılarınız, eklediğiniz zikirler, seçtiğiniz il ve ilçe,
+        Kaldığınız yer, yer imleriniz, hatim kaydınız, dualarınız, zikir sayılarınız, eklediğiniz zikirler, seçtiğiniz il, ilçe ya da şehir (ülkesiyle),
         vakit bildirimi seçimleriniz ve ayarlarınız yalnız cihazınızda saklanır. Uygulama verisi Google hesabı yedeğine alınmaz.
         Uygulamayı silerseniz ya da uygulama verisini temizlerseniz bunlar silinir.
       </p>
@@ -39,8 +39,8 @@ export default function NurAyetPrivacyPage() {
       <H2>Konum (isteğe bağlı)</H2>
       <p>
         Yaklaşık konum izni yalnız kıble ve namaz vakitleri ekranlarında, siz istediğinizde sorulur. Koordinat saklanmaz ve Uygulama
-        tarafından cihazdan dışarı gönderilmez. Namaz vakitleri ekranında konumunuzdan bulunan ilin adı saklanır. İzin vermeden de il
-        ve ilçeyi listeden seçebilirsiniz.
+        tarafından cihazdan dışarı gönderilmez. Namaz vakitleri ekranında konumunuzdan bulunan ilin ya da şehrin adı (yurt dışındaysa
+        ülkesiyle birlikte) saklanır. İzin vermeden de il, ilçe ya da şehri listeden seçebilirsiniz.
       </p>
 
       <H2>Diğer izinler</H2>

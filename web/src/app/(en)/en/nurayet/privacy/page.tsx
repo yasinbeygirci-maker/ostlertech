@@ -31,7 +31,7 @@ export default function NurAyetPrivacyEnPage() {
 
       <H2>What stays on your device</H2>
       <p>
-        Your reading position, bookmarks, khatm progress, duas, dhikr counts, the dhikr you add, your chosen province and district,
+        Your reading position, bookmarks, khatm progress, duas, dhikr counts, the dhikr you add, your chosen province, district or city (with its country),
         prayer notification choices and settings are stored only on your device. App data is not included in your Google account
         backup. It is deleted when you uninstall the App or clear its data.
       </p>
@@ -39,8 +39,8 @@ export default function NurAyetPrivacyEnPage() {
       <H2>Location (optional)</H2>
       <p>
         Approximate location is requested only on the qibla and prayer times screens, when you choose to use it. Coordinates are not
-        stored and the App does not send them off the device. On the prayer times screen, the name of the province found from your
-        location is saved. You can also choose the province and district from the list without granting permission.
+        stored and the App does not send them off the device. On the prayer times screen, the name of the province or city found from your
+        location (with its country, if outside Turkey) is saved. You can also choose the province, district or city from the list without granting permission.
       </p>
 
       <H2>Other permissions</H2>
