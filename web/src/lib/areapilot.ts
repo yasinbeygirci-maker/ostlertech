@@ -19,6 +19,8 @@ export const AREAPILOT = {
   releaseDateEn: "2026-12-01",
   installerSha256: "3C1D7D9B2399AD0A6B8DB872F7E6760CA5CCFB4A270D9D1E4DDC4C688ECFA198",
   releasesUrl: RELEASES,
+  /** Microsoft Store sayfası (Store ID 9N9G3HSWKJ8F; 2026-12-02 katalogda 1.0.5 yayında, HTTP 200). */
+  storeUrl: "https://apps.microsoft.com/detail/9N9G3HSWKJ8F",
   /** Sayfa HTML'inde yer almaz; yalnız e-posta bırakılınca sunucu yanıtında döner (lib/server). */
   downloads: {
     installer: `${RELEASES}/latest/download/AreaPilot-Kurulum.exe`,

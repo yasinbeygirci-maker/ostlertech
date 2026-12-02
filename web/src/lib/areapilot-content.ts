@@ -26,6 +26,8 @@ export interface AreaPilotCopy {
   ctaNote: string;
   /** Hero altı ve indirme kartı: AutoCAD LT uyarısı (Mert M3). */
   ltNote: string;
+  /** İndirme kartının altı: Microsoft Store kopyası. Düğme adları SpaceCalc paket/msstore/Kurucu.cs ile birebir. */
+  store: { p: string; button: string };
   /** "Mimarlar için" kısa bölümü; yalnız sayfanın zaten anlattığı davranışı söyler (Mert M1). */
   architects: { title: string; items: { h: string; p: string }[]; videoId: string; videoLabel: string };
   featuresTitle: string;
@@ -86,6 +88,10 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
     cta: "7 gün ücretsiz dene",
     ctaNote: `Windows · AutoCAD 2013-2027 · ilk kullanımdan itibaren ${A.trialDays} gün ücretsiz deneme`,
     ltNote: "AutoCAD (tam sürüm) gerekir; AutoCAD LT'de çalışmaz.",
+    store: {
+      p: "AreaPilot Microsoft Store'da da ücretsiz yayında; deneme, ücretsiz mod ve lisans aynı. Store'dan indirdikten sonra AutoCAD kapalıyken AreaPilot uygulamasını aç ve \"AutoCAD'e kur\" düğmesine bas. Güncellemeler Store'dan gelir.",
+      button: "Microsoft Store'da aç",
+    },
     architects: {
       title: "Mimarlar için: oda ve kat alan tablosu",
       items: [
@@ -191,7 +197,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       { q: "AutoCAD LT'de çalışır mı?", a: "Hayır. AreaPilot, AutoCAD'in .NET eklenti altyapısını kullanır; AutoCAD LT bu tür eklentileri yüklemez." },
       {
         q: "Nasıl kaldırırım?",
-        a: "Windows Ayarlar → Uygulamalar → Yüklü uygulamalar → AreaPilot → Kaldır. Eklenti dosyaları ve ayarları silinir. Deneme süresi kaydı bilgisayarda kalır (yeniden kurunca süre baştan başlamaz).",
+        a: "Windows Ayarlar → Uygulamalar → Yüklü uygulamalar → AreaPilot → Kaldır. Eklenti dosyaları ve ayarları silinir. Deneme süresi kaydı bilgisayarda kalır (yeniden kurunca süre baştan başlamaz). Microsoft Store kopyasında ÖNCE AreaPilot uygulamasındaki \"AutoCAD'den kaldır\" düğmesine bas, sonra uygulamayı Windows'tan kaldır; bu kopyada ayarlar bilgisayarda kalır.",
       },
       {
         q: "Kurulum dosyası neden imzalı değil?",
@@ -255,6 +261,10 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
     cta: "Try free for 7 days",
     ctaNote: `Windows · AutoCAD 2013-2027 · ${A.trialDays}-day free trial from first use`,
     ltNote: "Requires AutoCAD (full version); does not work in AutoCAD LT.",
+    store: {
+      p: 'AreaPilot is also available free on Microsoft Store, with the same trial, free mode and license. After installing it from the Store, close AutoCAD, open the AreaPilot app and press "Install into AutoCAD". Updates come through the Store.',
+      button: "Open in Microsoft Store",
+    },
     architects: {
       title: "For architects: a room and floor area table",
       items: [
@@ -357,7 +367,7 @@ export const AREAPILOT_COPY: Record<Lang, AreaPilotCopy> = {
       { q: "Does it work in AutoCAD LT?", a: "No. AreaPilot uses AutoCAD's .NET add-in platform, and AutoCAD LT does not load this kind of add-in." },
       {
         q: "How do I uninstall it?",
-        a: "Windows Settings → Apps → Installed apps → AreaPilot → Uninstall. The add-in files and settings are removed. The trial record stays on the computer (reinstalling does not restart the trial).",
+        a: "Windows Settings → Apps → Installed apps → AreaPilot → Uninstall. The add-in files and settings are removed. The trial record stays on the computer (reinstalling does not restart the trial). For the Microsoft Store copy, FIRST press \"Remove from AutoCAD\" in the AreaPilot app, then uninstall the app in Windows; with that copy the settings stay on the computer.",
       },
       {
         q: "Why is the installer not signed?",

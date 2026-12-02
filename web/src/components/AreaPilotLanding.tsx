@@ -58,6 +58,17 @@ export default function AreaPilotLanding({ lang }: { lang: Lang }) {
               <AlertTriangle size={20} className="mt-0.5 shrink-0 text-weak" aria-hidden /> {c.ltNote}
             </p>
             <BetaDownloadForm copy={c.form} lang={lang} privacyHref={privacyHref} />
+            <div className="mt-5 space-y-3 border-t border-line pt-5">
+              <p className="text-[15px] leading-relaxed text-muted">{c.store.p}</p>
+              <a
+                href={AREAPILOT.storeUrl}
+                target="_blank"
+                rel="noopener"
+                className="flex w-full items-center justify-center rounded-xl border border-primary/40 px-4 py-3 text-base font-semibold text-white hover:border-primary"
+              >
+                {c.store.button}
+              </a>
+            </div>
           </aside>
         </div>
       </section>

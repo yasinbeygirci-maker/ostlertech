@@ -110,7 +110,10 @@ export const URUNLER: Urun[] = [
     url: AREAPILOT.path,
     urlEn: AREAPILOT.enPath,
     cta: "AreaPilot'u dene (7 gün ücretsiz)",
-    ekler: [{ etiket: "Videolar", url: "/areapilot#videolar" }],
+    ekler: [
+      { etiket: "Microsoft Store'dan indir", url: AREAPILOT.storeUrl },
+      { etiket: "Videolar", url: "/areapilot#videolar" },
+    ],
     not: `Sürüm ${AREAPILOT.version}. İlk kullanımdan itibaren ${AREAPILOT.trialDays} gün ücretsiz deneme, sonra ücretsiz modda ${AREAPILOT.freeLimit} alana kadar.`,
     en: {
       ad: "AreaPilot",
@@ -118,7 +121,10 @@ export const URUNLER: Urun[] = [
       aciklama: "Finds the closed areas in an AutoCAD drawing, reads their codes from the text inside them and totals area and perimeter; writes the results into the drawing, adds a table and exports to Excel. Windows, AutoCAD 2013–2027.",
       platform: "Windows (AutoCAD)",
       cta: `Try AreaPilot free for ${AREAPILOT.trialDays} days`,
-      ekler: [{ etiket: "Videos", url: `${AREAPILOT.enPath}#videolar` }],
+      ekler: [
+        { etiket: "Get it from Microsoft Store", url: AREAPILOT.storeUrl },
+        { etiket: "Videos", url: `${AREAPILOT.enPath}#videolar` },
+      ],
       not: `Version ${AREAPILOT.version}. Free for ${AREAPILOT.trialDays} days from first use, then free mode for up to ${AREAPILOT.freeLimit} areas per run.`,
     },
   },
