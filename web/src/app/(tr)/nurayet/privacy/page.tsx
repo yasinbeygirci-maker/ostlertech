@@ -4,16 +4,16 @@ import { COMPANY } from "@/lib/site";
 
 // Kaynak: NurAyet deposu docs/gizlilik-taslak.md (1 Aralık 2026 kodu). İngilizcesi /en/nurayet/privacy; biri değişirse diğeri de.
 export const metadata: Metadata = {
-  title: "NurAyet Gizlilik Politikası",
-  description: "NurAyet: hesap yok, internet izni yok, reklam ve analitik yok; kayıtlarınız yalnız cihazınızda kalır.",
+  title: "Kur'anı Kerim Vakit Hatim Gizlilik Politikası",
+  description: "Kur'anı Kerim Vakit Hatim: hesap yok, internet izni yok, reklam ve analitik yok; kayıtlarınız yalnız cihazınızda kalır.",
   alternates: { canonical: "/nurayet/privacy", languages: { tr: "/nurayet/privacy", en: "/en/nurayet/privacy" } },
 };
 
 export default function NurAyetPrivacyPage() {
   return (
-    <LegalPage eyebrow="NurAyet" title="NurAyet Gizlilik Politikası" updatedOn="1 Aralık 2026" altLink={{ href: "/en/nurayet/privacy", label: "English" }} buyuk>
+    <LegalPage eyebrow="Kur'anı Kerim Vakit Hatim" title="Kur'anı Kerim Vakit Hatim Gizlilik Politikası" updatedOn="1 Aralık 2026" altLink={{ href: "/en/nurayet/privacy", label: "English" }} buyuk>
       <p>
-        Bu politika, NurAyet mobil uygulamasının (“Uygulama”) hangi bilgiyi nerede tuttuğunu anlatır. 6698 sayılı Kişisel Verilerin
+        Bu politika, Kur&apos;anı Kerim Vakit Hatim mobil uygulamasının (“Uygulama”) hangi bilgiyi nerede tuttuğunu anlatır. 6698 sayılı Kişisel Verilerin
         Korunması Kanunu (KVKK) kapsamında aydınlatma metni, AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında da bilgilendirme
         niteliğindedir.
       </p>

@@ -4,21 +4,21 @@ import { COMPANY } from "@/lib/site";
 
 // English version of /nurayet/privacy. Keep both in sync.
 export const metadata: Metadata = {
-  title: "NurAyet Privacy Policy",
-  description: "NurAyet: no account, no internet permission, no ads or analytics; what you save stays on your device.",
+  title: "Quran, Prayer Times, Khatm Privacy Policy",
+  description: "Quran, Prayer Times, Khatm: no account, no internet permission, no ads or analytics; what you save stays on your device.",
   alternates: { canonical: "/en/nurayet/privacy", languages: { tr: "/nurayet/privacy", en: "/en/nurayet/privacy" } },
 };
 
 export default function NurAyetPrivacyEnPage() {
   return (
-    <LegalPage eyebrow="NurAyet" title="NurAyet Privacy Policy" lang="en" updatedOn="1 December 2026" altLink={{ href: "/nurayet/privacy", label: "Türkçe sürüm" }} buyuk>
+    <LegalPage eyebrow="Quran, Prayer Times, Khatm" title="Quran, Prayer Times, Khatm Privacy Policy" lang="en" updatedOn="1 December 2026" altLink={{ href: "/nurayet/privacy", label: "Türkçe sürüm" }} buyuk>
       <p>
-        This policy explains what information the NurAyet mobile app (the &quot;App&quot;) keeps and where. It serves as the
+        This policy explains what information the Quran, Prayer Times, Khatm mobile app (the &quot;App&quot;) keeps and where. It serves as the
         information notice under Turkey&apos;s Personal Data Protection Law No. 6698 (KVKK) and the EU General Data Protection
         Regulation (GDPR).
       </p>
       <p>
-        NurAyet is developed by {COMPANY.legalName} – {COMPANY.tradeName} (sole proprietorship). Address: {COMPANY.address},
+        Quran, Prayer Times, Khatm is developed by {COMPANY.legalName} – {COMPANY.tradeName} (sole proprietorship). Address: {COMPANY.address},
         Türkiye. Contact: {COMPANY.email}
       </p>
 
