@@ -4,21 +4,21 @@ import { COMPANY } from "@/lib/site";
 
 // English version of /nurayet/privacy. Keep both in sync.
 export const metadata: Metadata = {
-  title: "Quran, Prayer Times, Khatm Privacy Policy",
-  description: "Quran, Prayer Times, Khatm: no account, no internet permission, no ads or analytics; what you save stays on your device.",
+  title: "Hayyalel Felah Privacy Policy",
+  description: "Hayyalel Felah: no account, no internet permission, no ads or analytics; what you save stays on your device.",
   alternates: { canonical: "/en/nurayet/privacy", languages: { tr: "/nurayet/privacy", en: "/en/nurayet/privacy" } },
 };
 
 export default function NurAyetPrivacyEnPage() {
   return (
-    <LegalPage eyebrow="Quran, Prayer Times, Khatm" title="Quran, Prayer Times, Khatm Privacy Policy" lang="en" updatedOn="1 December 2026" altLink={{ href: "/nurayet/privacy", label: "Türkçe sürüm" }} buyuk>
+    <LegalPage eyebrow="Hayyalel Felah" title="Hayyalel Felah Privacy Policy" lang="en" updatedOn="2 December 2026" altLink={{ href: "/nurayet/privacy", label: "Türkçe sürüm" }} buyuk>
       <p>
-        This policy explains what information the Quran, Prayer Times, Khatm mobile app (the &quot;App&quot;) keeps and where. It serves as the
+        This policy explains what information the Hayyalel Felah mobile app (the &quot;App&quot;) keeps and where. It serves as the
         information notice under Turkey&apos;s Personal Data Protection Law No. 6698 (KVKK) and the EU General Data Protection
         Regulation (GDPR).
       </p>
       <p>
-        Quran, Prayer Times, Khatm is developed by {COMPANY.legalName} – {COMPANY.tradeName} (sole proprietorship). Address: {COMPANY.address},
+        Hayyalel Felah is developed by {COMPANY.legalName} – {COMPANY.tradeName} (sole proprietorship). Address: {COMPANY.address},
         Türkiye. Contact: {COMPANY.email}
       </p>
 
