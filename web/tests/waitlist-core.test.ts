@@ -63,14 +63,14 @@ test("metinler (TR+EN): eski vaatler ve 'yanıt beklenmektedir' kalmadı", () =>
   for (const text of files) for (const re of yasak) assert.doesNotMatch(text, re, String(re));
 });
 
-test("gizlilik sayfaları: 18 Kasım 2026 tarihi var, Supabase sade yurt dışı cümlesi, sözleşme hikâyesi yok", () => {
+test("gizlilik sayfaları: 18 Kasım 2026 (SyncPass: 3 Aralık 2026) tarihi var, Supabase sade yurt dışı cümlesi, sözleşme hikâyesi yok", () => {
   const tr = read("src", "app", "(tr)", "gizlilik", "page.tsx");
   const en = read("src", "app", "(en)", "en", "privacy", "page.tsx");
   const sp = read("src", "app", "(tr)", "syncpass", "privacy", "page.tsx");
   assert.match(tr, /updatedOn="18 Kasım 2026"/);
   assert.match(en, /updatedOn="18 November 2026"/);
-  assert.match(sp, /EFFECTIVE_TR = "18 Kasım 2026"/);
-  assert.match(sp, /EFFECTIVE_EN = "18 November 2026"/);
+  assert.match(sp, /EFFECTIVE_TR = "3 Aralık 2026"/);
+  assert.match(sp, /EFFECTIVE_EN = "3 December 2026"/);
   // Yasin kararı (20 Kas 2026): sözleşme/Kurul/md. 9 anlatısı yok; yalnız sade genel yurt dışı cümlesi.
   for (const t of [tr, sp]) assert.match(t, /Bu hizmetlerin bir kısmı yurt dışındadır; verileriniz bu nedenle yurt dışında işlenir ve tutulur\./);
   for (const t of [en, sp]) assert.match(t, /Some of these services are located abroad; your data is therefore processed and stored abroad\./);

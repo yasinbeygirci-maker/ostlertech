@@ -10,8 +10,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/syncpass/privacy" },
 };
 
-const EFFECTIVE_TR = "18 Kasım 2026";
-const EFFECTIVE_EN = "18 November 2026";
+const EFFECTIVE_TR = "3 Aralık 2026";
+const EFFECTIVE_EN = "3 December 2026";
 const CONTACT_EMAIL = "destek@ostlertech.com";
 
 function Section({ n, title, id, children }: { n: string; title: string; id?: string; children: ReactNode }) {
@@ -104,7 +104,7 @@ export default function SyncPassPrivacyPolicy() {
               <li><C>openid</C>, <C>userinfo.email</C>, <C>userinfo.profile</C>: yedeğin hangi Google hesabına ait olduğunu belirlemek için.</li>
               <li><C>drive.appdata</C>: sizin Google Drive&apos;ınızdaki gizli uygulama verisi klasöründe tek bir yedek dosyası oluşturmak ve güncellemek için. SyncPass Drive&apos;ınızdaki diğer dosyaları göremez.</li>
             </ul>
-            <p>Yedek, yüklenmeden önce cihazınızda şifrelenir. OstlerTech sunucularında değil, Google hesabınızda saklanır ve yalnızca ana şifrenizle çözülebilir.</p>
+            <p>Yedek, yüklenmeden önce cihazınızda şifrelenir. OstlerTech sunucularında değil, Google hesabınızda saklanır ve ana şifrenizle çözülür. Ana şifrenizi değiştirirseniz Drive&apos;daki yedek, bir sonraki senkron onu yeni şifreyle yeniden yazana kadar eski ana şifrenizle açılabilir kalır.</p>
             <p>
               Yedeği istediğiniz zaman Google Drive&apos;dan silebilirsiniz: bilgisayarda drive.google.com&apos;da dişli simge → Ayarlar → Uygulamaları yönet → SyncPass&apos;in yanındaki Seçenekler → Gizli uygulama verilerini sil.
               SyncPass&apos;in erişimini <A href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</A> adresinden kaldırabilirsiniz.
@@ -239,8 +239,16 @@ export default function SyncPassPrivacyPolicy() {
             </ul>
           </Section>
 
-          <Section n="06" title="Acil durum erişimi">
-            <p>Acil durum erişimi bu sürümde güvendiğiniz kişiye kasanıza erişim vermez ve bu özellik için cihazınızdan veri çıkmaz. Girdiğiniz acil durum kişisinin e-posta adresi yalnızca telefonunuzda, uygulamanın özel alanında saklanır.</p>
+          <Section n="06" title="Acil durum kiti">
+            <p>SyncPass&apos;in yeni sürümlerinde (Android ve Masaüstü) bulunan acil durum kiti, seçtiğiniz kayıtları güvendiğiniz bir kişiye bırakabilmeniz için hazırlanan şifreli bir dosya (<C>.sppack</C>) ve ona ait bir anahtardır. Kit oluşturmak Premium gerektirir; kit açmak ücretsizdir ve kasa gerektirmez. Kit cihazınızda hazırlanır ve açılır; SyncPass kiti bize ya da başka bir hizmete göndermez, dosya yalnızca sizin seçtiğiniz yere kaydedilir.</p>
+            <ul className={list}>
+              <li>Dosyayı ve anahtarı birlikte elinde bulunduran herkes, ana şifreniz olmadan kitteki kayıtları okuyabilir. Anahtar şifrelenmemiş bir sırdır; dosyayla aynı yerde tutmayın.</li>
+              <li>Anahtar cihazda saklanmaz ve yalnızca kit oluşturulurken gösterilir. Android&apos;de anahtar sayfasını Android&apos;in yazdırma ekranıyla yazdırabilirsiniz; orada &quot;PDF olarak kaydet&quot;i ya da bir bulut yazdırma hizmetini seçerseniz anahtar o dosyaya ya da o hizmete gider. SyncPass Masaüstü&apos;nde yazdırma yoktur; anahtar ekranda gösterilir.</li>
+              <li>Kit dosyasını bir bulut klasörüne (örneğin Google Drive) kaydederseniz dosya şifreli olarak oraya gider.</li>
+              <li>Ana şifrenizi değiştirmek, daha önce verdiğiniz bir kiti geçersiz kılmaz. Kiti geri almak için dosyayı ya da anahtarı ortadan kaldırmanız gerekir.</li>
+              <li>Uygulama kitin içeriğini ve anahtarını cihazınızda tutmaz; yenileme hatırlatması için yalnızca son kitin tarihini ve kimliğini saklar.</li>
+            </ul>
+            <p>Önceki sürümlerdeki &quot;Acil durum erişimi&quot; özelliği kaldırıldı. O özellik için girdiğiniz acil durum kişisinin e-posta adresi, kasanızın kilidini açtığınızda cihazınızdan silinir.</p>
           </Section>
 
           <Section n="07" title="Saklama ve silme" id="silme">
@@ -248,6 +256,8 @@ export default function SyncPassPrivacyPolicy() {
             <ul className={list}>
               <li>Cihazınızdaki kayıtları uygulama içinden silebilirsiniz. Android&apos;de kasanızı şifreli bir yedek dosyası olarak dışa da aktarabilirsiniz; SyncPass Masaüstü&apos;nde dosyaya dışa aktarma yoktur.</li>
               <li>Google Drive&apos;daki bulut yedeği uygulama içinden silinmez. Kasayı sıfırlamak, &quot;Bağlantıyı Kes&quot; düğmesi ya da uygulamayı kaldırmak da onu silmez. Yedek, siz 3. bölümdeki yoldan Google Drive&apos;dan silene kadar Google Drive&apos;ınızda kalır.</li>
+              <li>Kaydettiğiniz acil durum kiti dosyaları (6. bölüm) uygulamanın dışında, sizin seçtiğiniz yerde durur. Kasayı sıfırlamak ya da uygulamayı kaldırmak onları silmez; dosyaları kaydettiğiniz yerden, basılı anahtarı da kendiniz ortadan kaldırırsınız.</li>
+              <li>Seyahat modunu açarsanız seçtiğiniz kayıtlar yalnızca o cihazdan silinir; tam kopya Google Drive&apos;daki yedeğinizde kalır ve dönüşte oradan geri gelir. Seyahat süresince o cihazda senkron kapalıdır. O cihazda kayıtlı bir kit dosyası, anahtarıyla birlikte, kaldırılan kayıtları da gösterebilir.</li>
               <li>Uygulamayı kaldırmak ya da verilerinizi silmek Google Play&apos;deki Premium aboneliğinizi iptal etmez; aboneliği Google Play&apos;den iptal edersiniz.</li>
               <li>Sunucumuzdaki lisans kayıtları (4. bölüm) bu yollarla silinmez. Silinmelerini istemek için lisans kodunuzla birlikte {CONTACT_EMAIL} adresine yazın; en geç 30 gün içinde sileriz. Bu kodla açılmış bilgisayarlar bir sonraki doğrulamada ücretsiz sürüme geçer; etkin Google Play Premium&apos;unuz varsa &quot;Kodumu al&quot; ile yeni bir kod alabilirsiniz.</li>
             </ul>
@@ -255,7 +265,7 @@ export default function SyncPassPrivacyPolicy() {
           </Section>
 
           <Section n="08" title="Güvenlik">
-            <p>Sektör standardı şifreleme kullanırız ve ana şifrenizi asla saklamayız. Ana şifrenizi unutursanız verileriniz, OstlerTech dahil hiç kimse tarafından kurtarılamaz.</p>
+            <p>Sektör standardı şifreleme kullanırız ve ana şifrenizi asla saklamayız. Ana şifrenizi de kurtarma anahtarınızı da kaybederseniz verileriniz, OstlerTech dahil hiç kimse tarafından kurtarılamaz. Oluşturduğunuz bir acil durum kiti ise, dosyası ve anahtarı elinde olan kişiye ana şifre olmadan içindeki kayıtları gösterir (6. bölüm).</p>
           </Section>
 
           <Section n="09" title="Çocuklar">
@@ -268,6 +278,7 @@ export default function SyncPassPrivacyPolicy() {
 
           <Section n="11" title="Değişiklikler">
             <p>Bu politikayı güncelleyebiliriz. Güncellemelerde yukarıdaki yürürlük tarihini değiştirir, önemli değişiklikleri uygulama içinde bildiririz.</p>
+            <p>3 Aralık 2026 güncellemesi: kaldırılan acil durum erişiminin yerine acil durum kiti anlatıldı (6. bölüm); ana şifre değişikliğinden sonra Drive yedeğinin durumu (3. bölüm), kit dosyalarının ve seyahat modunun saklamaya etkisi (7. bölüm) ve kurtarma anahtarıyla kitin güvenlik cümlesine etkisi (8. bölüm) eklendi.</p>
             <p>18 Kasım 2026 güncellemesi: lisans kayıtlarının Supabase&apos;in Avrupa Birliği&apos;ndeki (İrlanda) sunucularında, yani yurt dışında tutulduğu yurt dışı aktarım bölümünde belirtildi.</p>
             <p>17 Kasım 2026 güncellemesi: Android uygulamasındaki &quot;Masaüstünde de kullan&quot; ekranının sunucumuza gönderdiği bilgiler, sunucumuzdaki lisans kaydının içeriği ve saklama süresi, Microsoft Store Premium&apos;u, hizmet sağlayıcılarımız, yurt dışına aktarım, hukuki sebepler ve lisans kayıtlarının silinmesini isteme yolu eklendi (4., 7. ve 10. bölümler).</p>
             <p>10 Kasım 2026 güncellemesi: Google Drive&apos;daki yedeğin uygulama içinden değil Google Drive&apos;dan silindiği (silme yolu uygulamadaki anlatımla aynı yazıldı), &quot;Bağlantıyı Kes&quot; düğmesinin yedeği silmediği, SyncPass Masaüstü&apos;nde dosyaya dışa aktarma olmadığı ve uygulamayı kaldırmanın Google Play aboneliğini iptal etmediği açıkça yazıldı (3., 7. ve 10. bölümler).</p>
@@ -309,7 +320,7 @@ export default function SyncPassPrivacyPolicy() {
               <li><C>openid</C>, <C>userinfo.email</C>, <C>userinfo.profile</C>: to identify which Google account the backup belongs to.</li>
               <li><C>drive.appdata</C>: to create and update one backup file in the hidden application-data folder of your Google Drive. SyncPass cannot see any of your other Drive files.</li>
             </ul>
-            <p>The backup is encrypted on your device before it is uploaded. It is stored in your Google account, not on OstlerTech servers, and it can only be decrypted with your master password.</p>
+            <p>The backup is encrypted on your device before it is uploaded. It is stored in your Google account, not on OstlerTech servers, and it is decrypted with your master password. If you change your master password, the backup in Drive can still be opened with your old master password until the next sync rewrites it with the new one.</p>
             <p>
               You can delete the backup at any time in Google Drive: on a computer at drive.google.com, gear icon → Settings → Manage apps → Options next to SyncPass → Delete hidden app data. You can remove SyncPass&apos;s access at{" "}
               <A href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</A>.
@@ -443,8 +454,16 @@ export default function SyncPassPrivacyPolicy() {
             </ul>
           </Section>
 
-          <Section n="06" title="Emergency access">
-            <p>In this version, emergency access does not give the person you trust access to your vault, and no data leaves your device for this feature. The emergency contact email you enter is stored only on your phone, in the app&apos;s private storage.</p>
+          <Section n="06" title="Emergency kit">
+            <p>The emergency kit, available in newer versions of SyncPass (Android and Desktop), is an encrypted file (<C>.sppack</C>) and a matching key that let you leave the items you choose with someone you trust. Creating a kit requires Premium; opening a kit is free and does not need a vault. The kit is created and opened on your device; SyncPass does not send it to us or to any other service, and the file is saved only where you choose.</p>
+            <ul className={list}>
+              <li>Anyone who has both the file and the key can read the items in the kit without your master password. The key is an unencrypted secret; do not keep it in the same place as the file.</li>
+              <li>The key is not stored on the device and is shown only while the kit is being created. On Android you can print the key page with Android&apos;s print screen; if you choose &quot;Save as PDF&quot; or a cloud print service there, the key goes to that file or that service. SyncPass Desktop has no printing; the key is shown on screen.</li>
+              <li>If you save the kit file to a cloud folder (for example Google Drive), the file goes there in encrypted form.</li>
+              <li>Changing your master password does not invalidate a kit you have already given out. To take a kit back, the file or the key has to be destroyed.</li>
+              <li>The app does not keep the kit&apos;s contents or its key on your device; for the renewal reminder it stores only the date and ID of the last kit.</li>
+            </ul>
+            <p>The &quot;Emergency access&quot; feature of earlier versions has been removed. The emergency contact email you entered for it is deleted from your device when you unlock your vault.</p>
           </Section>
 
           <Section n="07" title="Retention and deletion" id="deletion">
@@ -452,6 +471,8 @@ export default function SyncPassPrivacyPolicy() {
             <ul className={list}>
               <li>You can delete the items on your device within the app. On Android you can also export your vault as an encrypted backup file; SyncPass Desktop has no export to a file.</li>
               <li>The cloud backup in Google Drive cannot be deleted from within the app, and resetting the vault, the &quot;Disconnect&quot; button or uninstalling the app does not delete it either. It stays in your Google Drive until you delete it there as described in section 3.</li>
+              <li>Emergency kit files you save (section 6) are outside the app, in the place you chose. Resetting the vault or uninstalling the app does not delete them; you delete the files where you saved them and destroy the printed key yourself.</li>
+              <li>If you turn on travel mode, the items you select are deleted from that device only; the full copy stays in your Google Drive backup and comes back from there when you return. Sync is off on that device during the trip. A kit file saved on that device, together with its key, can still show the removed items.</li>
               <li>Uninstalling the app or deleting your data does not cancel a Premium subscription on Google Play; you cancel it in Google Play.</li>
               <li>License records on our server (section 4) are not deleted this way. To ask us to delete them, write to {CONTACT_EMAIL} with your license key; we delete them within 30 days at the latest. Computers unlocked with that key switch to the free version at their next check; if you have an active Google Play Premium you can get a new key with &quot;Get my code&quot;.</li>
             </ul>
@@ -459,7 +480,7 @@ export default function SyncPassPrivacyPolicy() {
           </Section>
 
           <Section n="08" title="Security">
-            <p>We use industry-standard encryption and never store your master password. If you forget your master password, your data cannot be recovered, including by OstlerTech.</p>
+            <p>We use industry-standard encryption and never store your master password. If you lose both your master password and your recovery key, your data cannot be recovered by anyone, including OstlerTech. An emergency kit you create, however, shows the items in it to whoever has its file and key, without the master password (section 6).</p>
           </Section>
 
           <Section n="09" title="Children">
@@ -472,6 +493,7 @@ export default function SyncPassPrivacyPolicy() {
 
           <Section n="11" title="Changes">
             <p>We may update this policy. We will change the effective date above and, for significant changes, notify you in the app.</p>
+            <p>Update of 3 December 2026: replaced the removed emergency access with a description of the emergency kit (section 6); added what happens to the Drive backup after a master password change (section 3), how kit files and travel mode affect retention (section 7), and how the recovery key and the kit affect the security statement (section 8).</p>
             <p>Update of 18 November 2026: stated in the transfers section that license records are stored on Supabase&apos;s servers in the European Union (Ireland), that is, outside Türkiye.</p>
             <p>Update of 17 November 2026: added what the &quot;Use on desktop too&quot; screen of the Android app sends to our server, what the license record on our server contains and how long it is kept, Premium from the Microsoft Store, our service providers, transfers abroad, the legal bases and how to ask for license records to be deleted (sections 4, 7 and 10).</p>
             <p>Update of 10 November 2026: made clear that the backup in Google Drive is deleted in Google Drive, not within the app (the steps now match the app&apos;s own instructions), that the &quot;Disconnect&quot; button does not delete it, that SyncPass Desktop has no export to a file, and that uninstalling the app does not cancel a Google Play subscription (sections 3, 7 and 10).</p>
