@@ -51,7 +51,7 @@ export function Bolum({ no, title, children }: { no: string; title: string; chil
 }
 
 const GIZLILIK = {
-  tr: { etiket: "Yasal Belge", bas: "Gizlilik", vurgu: "Politikası", surum: "Versiyon", tarih: "Son Güncelleme", soru: "Sorularınız mı var?", destek: "Hızlı Destek", web: "Kurumsal Web", marka: "Google Play ve Android, Google LLC'nin ticari markalarıdır." },
+  tr: { etiket: "Yasal Belge", bas: "Gizlilik", vurgu: "Politikası", surum: "Sürüm", tarih: "Son Güncelleme", soru: "Sorularınız mı var?", destek: "Hızlı Destek", web: "Kurumsal Web", marka: "Google Play ve Android, Google LLC'nin ticari markalarıdır." },
   en: { etiket: "Legal Document", bas: "Privacy", vurgu: "Policy", surum: "Version", tarih: "Last updated", soru: "Questions?", destek: "Support", web: "Website", marka: "Google Play and Android are trademarks of Google LLC." },
 };
 

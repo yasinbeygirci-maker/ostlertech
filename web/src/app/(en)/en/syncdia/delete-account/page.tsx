@@ -14,7 +14,7 @@ export const metadata = syncDiaMeta({
 export default function SyncDiaDeleteAccountEnPage() {
   return (
     <SyncDiaSilmeDuzeni lang="en" title={TITLE}>
-      <p>This page is for the <Kalin>SyncDia</Kalin> app on Google Play (developer: <Kalin>OstlerTech</Kalin>).</p>
+      <p>This page is for the <Kalin>SyncDia</Kalin> Android app (developer: <Kalin>OstlerTech</Kalin>). SyncDia is not yet available on Google Play.</p>
 
       <Kutu title="How Can You Delete Your Data?">
         <p>SyncDia has no accounts. Your health records and profile are stored on your phone.</p>
@@ -29,9 +29,9 @@ export default function SyncDiaDeleteAccountEnPage() {
       <Kutu title="Deletion Procedure and Timing">
         <Liste>
           <li><Kalin>Deleted (immediately):</Kalin> glucose, meal, insulin and exercise records, notes, profile, settings and reports held in the app on your phone.</li>
-          <li><Kalin>Remaining:</Kalin> records written to Health Connect stay in Health Connect; you can delete them in your phone&apos;s Health Connect settings. PDF reports and messages you shared remain with the recipient.</li>
-          <li><Kalin>Third-party records:</Kalin> Open Food Facts records of barcode lookups (its policy states 3 years for visit logs including IP addresses) and Google&apos;s barcode scanner data are kept under their own policies; we cannot delete them.</li>
-          <li><Kalin>Data with us:</Kalin> the app does not send your health records to our servers, so the app creates no health record that you would need to ask us to delete. Support email is kept for 1 year after the matter is closed; you may ask for earlier deletion.</li>
+          <li><Kalin>What remains:</Kalin> records written to Health Connect stay in Health Connect; you can delete them in your phone&apos;s Health Connect settings. PDF reports and messages you shared remain with the recipient.</li>
+          <li><Kalin>Third-party records:</Kalin> Open Food Facts records of barcode lookups (its policy states that visit logs including IP addresses are kept for 3 years) and Google&apos;s barcode scanner data are kept under their own policies; we cannot delete them.</li>
+          <li><Kalin>Data with us:</Kalin> the app does not send your health records to our servers, so no health record reaches us from the app that you would need to ask us to delete. Support email, including anything you wrote in it, is kept for 1 year after the matter is closed; you may ask for earlier deletion.</li>
         </Liste>
       </Kutu>
 

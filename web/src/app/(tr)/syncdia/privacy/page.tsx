@@ -16,10 +16,10 @@ export default function SyncDiaPrivacyPage() {
       giris={
         <>
           <p>
-            Bu politika Google Play&apos;deki <Kalin>SyncDia</Kalin> uygulaması (geliştirici: <Kalin>OstlerTech</Kalin>) içindir. Veri sorumlusu:{" "}
+            Bu politika <Kalin>SyncDia</Kalin> Android uygulaması (geliştirici: <Kalin>OstlerTech</Kalin>) içindir. Veri sorumlusu:{" "}
             {COMPANY.legalName} ({COMPANY.tradeName}), {COMPANY.address}, Türkiye. İletişim: <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti>.
           </p>
-          <p>SyncDia bir diyabet günlüğüdür. Uygulamada hesap ve giriş yoktur. Sağlık kayıtlarınız bize gönderilmez ve sunucularımızda tutulmaz. Uygulamada reklam yoktur.</p>
+          <p>SyncDia bir diyabet günlüğüdür. Uygulamada hesap ve giriş yoktur. Uygulama sağlık kayıtlarınızı bize göndermez; bu kayıtlar sunucularımızda tutulmaz. Uygulamada reklam yoktur.</p>
           <p className="rounded-xl border border-primary/30 bg-primary/10 p-4 text-white">SyncDia henüz Google Play&apos;de yayında değildir; bu metin ilk sürüm içindir.</p>
         </>
       }
@@ -53,11 +53,11 @@ export default function SyncDiaPrivacyPage() {
           <Kalin>Barkod araması (Open Food Facts).</Kalin> Paketli bir ürünün barkodunu taradığınızda, karbonhidrat bilgisini almak için barkod numarası Open Food Facts
           derneğine (Fransa) gönderilir. İstekle birlikte telefonunuzun IP adresi ve uygulamanın adı ile sürümü de ulaşır. Sağlık kayıtlarınız, profil bilgileriniz ve adınız
           gönderilmez. Open Food Facts&apos;in gizlilik politikası, IP adresi içeren ziyaret kayıtlarının güvenlik ve teknik amaçlarla 3 yıl saklandığını belirtir:{" "}
-          <Baglanti href="https://world.openfoodfacts.org/privacy" /> . Barkod taramazsanız bu istek yapılmaz.
+          <Baglanti href="https://world.openfoodfacts.org/privacy" />. Barkod taramazsanız bu istek yapılmaz.
         </p>
         <p>
           <Kalin>Barkod tarayıcı (Google ML Kit).</Kalin> Barkod, Google&apos;ın kod tarayıcısıyla okunur. Google&apos;ın açıklamasına göre ML Kit; cihaz bilgisi (üretici,
-          model, işletim sistemi sürümü gibi), uygulama bilgisi, cihaz ya da diğer kimlikler, başarım ölçüleri, kullanılan ayar, girdi ve çıktı boyutu, özellik sürümü, olay
+          model, işletim sistemi sürümü gibi), uygulama bilgisi, cihaz ya da diğer kimlikler, performans ölçümleri, kullanılan ayar, girdi ve çıktı boyutu, özellik sürümü, olay
           türü ve hata kodlarını teşhis ve kullanım analizi için toplar. Google bu verilerin aktarım sırasında şifrelendiğini (HTTPS) ve üçüncü taraflara aktarılmadığını
           belirtir: <Baglanti href="https://developers.google.com/ml-kit/android-data-disclosure" />
         </p>
@@ -67,12 +67,12 @@ export default function SyncDiaPrivacyPage() {
         </p>
         <p>
           <Kalin>Sizin gönderdikleriniz.</Kalin> PDF raporunu paylaştığınızda telefonunuzun paylaşım ekranı açılır. SOS düğmesini kullandığınızda, son şeker değerinizi içeren
-          hazır bir mesaj mesaj uygulamanızda açılır. Alıcıyı siz seçersiniz ve gönderimi siz yaparsınız. Gönderilen rapor ve mesaj alıcıda ve kullandığınız uygulamada kalır.
+          hazır bir mesaj, mesajlaşma uygulamanızda açılır. Alıcıyı siz seçersiniz ve gönderimi siz yaparsınız. Gönderilen rapor ve mesaj alıcıda ve kullandığınız uygulamada kalır.
         </p>
         <p>
           <Kalin>Destek yazışmaları.</Kalin> Bize e-posta yazarsanız e-posta adresiniz ve mesajınız size yanıt vermek için işlenir.{" "}
-          <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti> adresine gelen e-postalar Cloudflare, Inc. (ABD) üzerinden posta kutumuza iletilir. Lütfen
-          gerekmedikçe sağlık bilgisi göndermeyin.
+          <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti> adresine gelen e-postalar Cloudflare, Inc. (ABD) üzerinden posta kutumuza (Google&apos;ın Gmail hizmeti) iletilir. Lütfen
+          e-postanıza sağlık bilginizi eklemeyin.
         </p>
       </Bolum>
 
@@ -109,7 +109,7 @@ export default function SyncDiaPrivacyPage() {
           sayılı Kanun&apos;un 5. maddesinin 2. fıkrasının (c) bendidir (bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması). Veriler elektronik ortamda,
           uygulama ve e-posta yoluyla toplanır.
         </p>
-        <p><Kalin>Verileriniz yurt dışına gider:</Kalin> barkod numarası ve IP adresiniz Fransa&apos;daki Open Food Facts&apos;e; barkod tarayıcı verileri Google&apos;a (yurt dışı); destek e-postaları ABD&apos;li Cloudflare üzerinden.</p>
+        <p><Kalin>Verileriniz yurt dışına gider:</Kalin> barkod numarası ve IP adresiniz Fransa&apos;daki Open Food Facts&apos;e, barkod tarayıcı verileri Google&apos;a gider; destek e-postaları ABD merkezli Cloudflare üzerinden iletilir ve Google&apos;ın e-posta hizmetinde saklanır.</p>
       </Bolum>
 
       <Bolum no="07" title="Haklarınız">
@@ -117,15 +117,14 @@ export default function SyncDiaPrivacyPage() {
           6698 sayılı Kanun&apos;un 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacını öğrenme, yurt içinde ve yurt dışında
           aktarıldığı üçüncü kişileri bilme, düzeltme ve silme isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, münhasıran otomatik analizle aleyhinize çıkan
           sonuca itiraz etme ve zararınızın giderilmesini isteme haklarınız vardır. Başvuru: <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti>.
-          Başvurunuzu en geç 30 gün içinde yanıtlarız. Sağlık kayıtlarınız bizde bulunmadığı için bu kayıtlar telefonunuzdan sizin tarafınızdan görülür, düzeltilir ya da
-          silinir.
+          Başvurunuzu en geç 30 gün içinde yanıtlarız. Uygulamadaki sağlık kayıtlarınız bizde bulunmadığı için bunları telefonunuzda kendiniz görebilirsiniz. Bu sürümde kayıtlar tek tek düzeltilemez ve silinemez; Ayarlar &gt; Tüm verilerimi sil seçeneğiyle hepsini silebilirsiniz.
         </p>
       </Bolum>
 
       <Bolum no="08" title="Çocuklar">
         <p>
           SyncDia 9 yaş ve üzeri kullanıcılar içindir. Daha küçük çocuklar için uygulamayı velisi kullanmalıdır. SyncDia hesap, e-posta ya da konum istemez ve reklam göstermez; ad alanı isteğe bağlıdır. Çocuğun telefonunda girilen kayıtlar da o telefonda saklanır; yukarıda
-          sayılan dışarı çıkan veriler çocuk kullandığında da geçerlidir. Çocuklar uygulamayı velisinin bilgisi ve gözetiminde kullanmalıdır.
+          sayılan dışarı çıkan veriler çocuk kullandığında da geçerlidir. Çocuklar uygulamayı velilerinin bilgisi ve gözetiminde kullanmalıdır.
         </p>
       </Bolum>
 

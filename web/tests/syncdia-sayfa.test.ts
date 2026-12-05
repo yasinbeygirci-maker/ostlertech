@@ -31,6 +31,9 @@ test("syncdia gizlilik: henüz yayında değil satırı, tıbbi uyarı ve 10 bö
   const [tr, en] = ["tr", "en"].map((d) => sayfalar.find((s) => s.dil === d && s.yol.endsWith("privacy"))!.metin);
   assert.ok(tr.includes("SyncDia henüz Google Play&apos;de yayında değildir; bu metin ilk sürüm içindir."));
   assert.ok(en.includes("SyncDia is not yet available on Google Play; this text applies to the first release."));
+  const [trSil, enSil] = ["tr", "en"].map((d) => sayfalar.find((s) => s.dil === d && s.yol.endsWith("delete-account"))!.metin);
+  assert.ok(trSil.includes("SyncDia henüz Google Play&apos;de yayında değildir."));
+  assert.ok(enSil.includes("SyncDia is not yet available on Google Play."));
   assert.ok(tr.includes("SyncDia tıbbi cihaz değildir."));
   assert.ok(en.includes("SyncDia is not a medical device."));
   // En küçük yaş: Yasin kararı 5 Aralık 2026.

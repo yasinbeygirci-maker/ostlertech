@@ -16,10 +16,10 @@ export default function SyncDiaPrivacyEnPage() {
       giris={
         <>
           <p>
-            This policy covers the <Kalin>SyncDia</Kalin> app on Google Play (developer: <Kalin>OstlerTech</Kalin>). Data controller: {COMPANY.legalName} ({COMPANY.tradeName}),{" "}
+            This policy covers the <Kalin>SyncDia</Kalin> Android app (developer: <Kalin>OstlerTech</Kalin>). Data controller: {COMPANY.legalName} ({COMPANY.tradeName}),{" "}
             {COMPANY.address}, Türkiye. Contact: <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti>.
           </p>
-          <p>SyncDia is a diabetes diary. It has no accounts and no sign-in. Your health records are not sent to us and are not kept on our servers. The app shows no ads.</p>
+          <p>SyncDia is a diabetes diary. It has no accounts and no sign-in. The app does not send your health records to us, and they are not kept on our servers. The app shows no ads.</p>
           <p className="rounded-xl border border-primary/30 bg-primary/10 p-4 text-white">SyncDia is not yet available on Google Play; this text applies to the first release.</p>
         </>
       }
@@ -27,7 +27,7 @@ export default function SyncDiaPrivacyEnPage() {
       <Bolum no="01" title="Information We Collect">
         <p>You enter the following and it is stored on your phone:</p>
         <Liste>
-          <li><Kalin>Health records:</Kalin> glucose readings, meal and carbohydrate, insulin and exercise entries, and your notes.</li>
+          <li><Kalin>Health records:</Kalin> glucose readings, meal, carbohydrate, insulin and exercise entries, and your notes.</li>
           <li><Kalin>Profile:</Kalin> an optional name or nickname, date of birth, weight and diabetes type.</li>
           <li><Kalin>Settings:</Kalin> units, language, biometric lock choice and similar preferences.</li>
           <li><Kalin>Reports:</Kalin> PDF reports you create.</li>
@@ -53,7 +53,7 @@ export default function SyncDiaPrivacyEnPage() {
           <Kalin>Barcode lookup (Open Food Facts).</Kalin> When you scan a packaged product, the barcode number is sent to the Open Food Facts association (France) to fetch
           carbohydrate information. Your phone&apos;s IP address and the app name and version reach them with the request. Your health records, profile and name are not sent.
           The Open Food Facts privacy policy states that visit logs including IP addresses are kept for 3 years for security and technical purposes:{" "}
-          <Baglanti href="https://world.openfoodfacts.org/privacy" /> . If you do not scan a barcode, this request is not made.
+          <Baglanti href="https://world.openfoodfacts.org/privacy" />. If you do not scan a barcode, this request is not made.
         </p>
         <p>
           <Kalin>Barcode scanner (Google ML Kit).</Kalin> Barcodes are read with Google&apos;s code scanner. According to Google, ML Kit collects device information (such as
@@ -72,7 +72,7 @@ export default function SyncDiaPrivacyEnPage() {
         </p>
         <p>
           <Kalin>Support email.</Kalin> If you email us, we process your address and message to reply. Email to <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti>{" "}
-          is forwarded to our mailbox through Cloudflare, Inc. (USA). Please do not send health information unless necessary.
+          is forwarded through Cloudflare, Inc. (USA) to our mailbox (Google&apos;s Gmail service). Please do not include health information in your email.
         </p>
       </Bolum>
 
@@ -83,8 +83,8 @@ export default function SyncDiaPrivacyEnPage() {
             data from Health Connect. You can manage permissions and written records in Health Connect settings.
           </li>
           <li>The app has internet and network state permissions; barcode lookup needs the internet.</li>
-          <li>The notification permission is for app notifications created on your phone. This version gives no glucose alarms.</li>
-          <li>The biometric permission is for the optional lock; the app does not receive your fingerprint or face data, your phone performs the check.</li>
+          <li>The notification permission is for app notifications created on your phone. This version has no glucose alarms.</li>
+          <li>The biometric permission is for the optional lock. The app does not receive your fingerprint or face data; your phone performs the check.</li>
           <li>The app does not request camera, location, microphone, SMS or Bluetooth permissions.</li>
         </Liste>
       </Bolum>
@@ -109,15 +109,14 @@ export default function SyncDiaPrivacyEnPage() {
           5(2)(c) of Turkish Law No. 6698 on the Protection of Personal Data (directly related to the conclusion or performance of a contract). Data is collected
           electronically, through the app and by email.
         </p>
-        <p><Kalin>Your data goes abroad from Türkiye:</Kalin> the barcode number and your IP address to Open Food Facts in France; barcode scanner data to Google (outside Türkiye); support email through Cloudflare in the USA.</p>
+        <p><Kalin>Your data goes abroad from Türkiye:</Kalin> the barcode number and your IP address to Open Food Facts in France; barcode scanner data to Google; support email passes through Cloudflare in the USA and is stored in Google&apos;s email service.</p>
       </Bolum>
 
       <Bolum no="07" title="Your Rights">
         <p>
           Under Article 11 of Law No. 6698 you may learn whether your personal data is processed, request information, learn the purpose, know the third parties in Türkiye or
           abroad to whom it is transferred, request correction or deletion and that recipients be informed of this, object to a result against you arising solely from automated
-          analysis, and claim compensation for damage. Write to <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti>. We reply within 30 days at the latest. As
-          we do not hold your health records, you view, correct or delete them on your phone yourself.
+          analysis, and claim compensation for damage. Write to <Baglanti href={`mailto:${COMPANY.email}`}>{COMPANY.email}</Baglanti>. We reply within 30 days at the latest. As we do not hold the health records in the app, you can view them yourself on your phone. This version cannot edit or delete individual records; you can delete all of them with Settings &gt; Delete all my data.
         </p>
       </Bolum>
 
@@ -130,8 +129,7 @@ export default function SyncDiaPrivacyEnPage() {
 
       <Bolum no="09" title="Medical Notice">
         <p>
-          SyncDia is not a medical device. It does not diagnose, treat, cure or prevent any medical condition. It does not calculate or recommend insulin doses. This version
-          gives no glucose alarms and shows no glucose predictions. It does not replace your glucose meter or sensor. Consult a healthcare professional for medical advice,
+          SyncDia is not a medical device. It does not diagnose, treat, cure or prevent any medical condition. It does not calculate or recommend insulin doses. This version has no glucose alarms and shows no glucose predictions. It does not replace your glucose meter or sensor. Consult a healthcare professional for medical advice,
           diagnosis or treatment. In an emergency, call your local emergency number.
         </p>
       </Bolum>
