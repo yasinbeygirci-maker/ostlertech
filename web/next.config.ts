@@ -25,6 +25,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/privacy", destination: "/syncpass/privacy", permanent: true },
+      // SyncDia (eski ad DiaSync): sayfalar 2026-12-05'te /syncdia altına taşındı; eski adresler kalıcı yönlenir.
+      { source: "/diasync/privacy", destination: "/syncdia/privacy", permanent: true },
+      { source: "/diasync/delete-account", destination: "/syncdia/delete-account", permanent: true },
       // Uch Uch (eski adlar Vızvız ve Skimwing): eski gizlilik adresleri zincirsiz, doğrudan yeni adrese kalıcı yönlenir.
       { source: "/vizviz/privacy", destination: "/uchuch/privacy", permanent: true },
       { source: "/skimwing/privacy", destination: "/uchuch/privacy", permanent: true },

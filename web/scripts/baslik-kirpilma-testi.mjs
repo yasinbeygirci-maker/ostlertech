@@ -24,7 +24,7 @@ const PALET = arg("palet", "");
 const WIDTHS = [1440, 1024, 768, 390];
 
 const ROTALAR_VARSAYILAN = [
-  "/", "/areapilot", "/cornertab", "/cornertab/privacy", "/diasync/delete-account", "/diasync/privacy", "/dijital-guvenlik-plani", "/telefon-calinirsa",
+  "/", "/areapilot", "/cornertab", "/cornertab/privacy", "/en/syncdia/delete-account", "/en/syncdia/privacy", "/syncdia/delete-account", "/syncdia/privacy", "/dijital-guvenlik-plani", "/telefon-calinirsa",
   "/en", "/en/areapilot", "/en/areapilot/help", "/en/cornertab", "/en/cornertab/privacy", "/en/digital-security-plan", "/en/if-your-phone-is-stolen", "/en/offline-password-manager",
   "/en/oklar/privacy", "/en/otopark/privacy", "/en/password-manager-comparison", "/en/password-manager-with-authenticator",
   "/en/pricing", "/en/privacy", "/en/refunds", "/en/security-checklist", "/en/syncsite", "/en/syncsite/delete-account",

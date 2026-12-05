@@ -50,7 +50,7 @@ const columns = [
       { href: "/kullanim-sartlari", label: "Kullanım ve satış koşulları" },
       { href: "/teslimat-ve-iade", label: "Teslimat ve iade" },
       { href: "/syncpass/privacy", label: "SyncPass gizlilik" },
-      { href: "/diasync/privacy", label: "SyncDia gizlilik" },
+      { href: "/syncdia/privacy", label: "SyncDia gizlilik" },
     ],
   },
 ];

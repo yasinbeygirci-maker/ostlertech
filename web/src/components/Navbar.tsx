@@ -33,6 +33,8 @@ const EN_PATH: Record<string, string> = {
   "/sifre-yoneticisi": "/en/offline-password-manager",
   "/sifre-yoneticisi-karsilastirma": "/en/password-manager-comparison",
   "/satin-al": "/en/pricing",
+  "/syncdia/privacy": "/en/syncdia/privacy",
+  "/syncdia/delete-account": "/en/syncdia/delete-account",
   "/syncsite": "/en/syncsite",
   "/syncsite/gizlilik": "/en/syncsite/privacy",
   "/syncsite/hesap-silme": "/en/syncsite/delete-account",

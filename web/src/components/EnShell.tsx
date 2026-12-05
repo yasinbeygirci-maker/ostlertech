@@ -46,7 +46,7 @@ export function EnHeader({ trHref = "/", cta }: { trHref?: string; cta?: { href:
   );
 }
 
-// Footer.tsx'teki sütunların karşılığı. Türkçesi olmayan sayfa (SyncDia gizlilik) "(Turkish)" notuyla Türkçe sayfaya gider.
+// Footer.tsx'teki sütunların karşılığı.
 const columns = [
   {
     title: "SyncPass",
@@ -93,7 +93,7 @@ const columns = [
       { href: "/en/terms", label: "Terms of use and sale" },
       { href: "/en/refunds", label: "Delivery and refunds" },
       { href: "/syncpass/privacy#en", label: "SyncPass privacy" },
-      { href: "/diasync/privacy", label: "SyncDia privacy (Turkish)", lang: "tr" },
+      { href: "/en/syncdia/privacy", label: "SyncDia privacy" },
     ],
   },
 ];

@@ -131,9 +131,9 @@ export const URUNLER: Urun[] = [
   {
     id: "diasync",
     ad: "SyncDia",
-    slogan: "Sağlık ve Diyabet Takibinde Akıllı Senkronizasyon",
-    aciklama: "Sağlık/Diyabet takibi odaklı bir senkronizasyon uygulamasıdır. Akıllı telefon uygulaması ile akıllı saat (Wear OS) arasında entegre çalışarak sağlık verilerinin anlık takibini ve güvenli senkronizasyonunu sağlar.",
-    platform: "Android ve Wear OS (iOS ve macOS yakında)",
+    slogan: "Telefonunda diyabet günlüğü",
+    aciklama: "Şeker ölçümü, öğün ve karbonhidrat, insülin ve egzersiz kayıtlarını ve notlarını girdiğin bir diyabet günlüğü. Kayıtlar telefonunda saklanır; PDF raporu oluşturabilirsin. Tıbbi cihaz değildir.",
+    platform: "Android",
     ikon: "HeartPulse",
     gorsel: "/products/syncdia.png",
     renk: "#00F5D4",
@@ -141,9 +141,9 @@ export const URUNLER: Urun[] = [
     url: null,
     en: {
       ad: "SyncDia",
-      slogan: "Smart sync for health and diabetes tracking",
-      aciklama: "A sync app focused on health and diabetes tracking. The phone app works together with a smartwatch (Wear OS) to follow health data in real time and keep it in sync securely.",
-      platform: "Android and Wear OS (iOS and macOS coming soon)",
+      slogan: "A diabetes diary on your phone",
+      aciklama: "A diabetes diary for your glucose readings, meals and carbohydrates, insulin, exercise and notes. Records are stored on your phone, and you can create PDF reports. It is not a medical device.",
+      platform: "Android",
     },
   },
   {
